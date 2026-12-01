@@ -24,8 +24,13 @@ http://localhost:3131.
 ## Hosting
 
 - The site's address is **strategicairportsolutions.com** (moved from lescappetta.com on 2026-12-01).
-  **lescappetta.com** should send visitors to it with a permanent (301) redirect, so Google
-  treats the two as one site and doesn't count duplicate content.
+  **lescappetta.com** (in gratefulstrings88's Namecheap since 2026-12-01) forwards visitors here.
+  It is served by GitHub Pages from the repo `gratefulstrings88/lescappetta-site`, whose
+  `index.html` and `404.html` are a forwarding page (instant refresh, canonical link and
+  `noindex`), so `https://lescappetta.com` keeps its padlock. Namecheap's own URL redirect was
+  not used because it doesn't handle `https://`. The old site is in that repo's history (9b01919).
+  Its DNS uses the same GitHub A/AAAA records, with `www` → `gratefulstrings88.github.io`, and
+  Namecheap email-forwarding MX/SPF records (no forwarders are defined).
 - **GitHub Pages**, from the `main` branch, with custom domain `strategicairportsolutions.com` and
   **Enforce HTTPS** turned on.
 - **DNS at Namecheap** for strategicairportsolutions.com:
@@ -56,14 +61,16 @@ The email and phone appear in two places: the **Contact** section and the JSON-L
 `<head>`. Change both together. The page title, description and share text are also in `<head>`.
 If the site gets more pages, add each one to `sitemap.xml`.
 
+## Done (2026-12-01)
+
+- **Google Search Console:** domain property `strategicairportsolutions.com` verified (TXT record
+  in Namecheap) under gratefulstrings88's Google account, sitemap submitted, home page indexing
+  requested.
+- **Email:** `Les.Cappetta@strategicairportsolutions.com` on Google Workspace, tested both ways.
+- **Handoff from Cyrus:** lescappetta.com domain and `lescappetta-site` repo now belong to
+  gratefulstrings88.
+
 ## Still open
 
-- **Google Search Console:** add the domain property `strategicairportsolutions.com`, verify it with
-  the TXT record Google gives (add it in Namecheap › Advanced DNS), then submit
-  `https://strategicairportsolutions.com/sitemap.xml` and request indexing of the home page. If
-  lescappetta.com was already added, use Search Console's Change of Address tool to point it here.
 - **Headshot:** replace `img/les-cappetta.jpg` with a full-size photo from Les. Keep the
   filename, or update the `<img>` and the JSON-LD `image`.
-- **Email:** the site shows `Les.Cappetta@strategicairportsolutions.com`, hosted on Google
-  Workspace. Check that the address exists there, that the domain's MX records point to Google,
-  and that a test email reaches Les.
