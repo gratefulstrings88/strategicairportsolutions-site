@@ -1,4 +1,4 @@
-# lescappetta.com: notes for Claude
+# strategicairportsolutions.com: notes for Claude
 
 This is the one-page website for **Les Cappetta** and his firm **Strategic Airport Solutions, LLC
 (SAS, LLC)**. Its job is credibility: press, city officials and airport staff should leave sure he
@@ -14,7 +14,7 @@ is a serious, experienced advisor. Keep it concise, simple and polished.
 | `favicon.svg` | The LC monogram in the browser tab |
 | `404.html` | Page-not-found screen |
 | `robots.txt`, `sitemap.xml` | Tell search engines to index the site |
-| `CNAME` | `lescappetta.com`, the custom domain for GitHub Pages |
+| `CNAME` | `strategicairportsolutions.com`, the custom domain for GitHub Pages |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 There is no build step and no framework. Edit the HTML, commit, push to `main`, and GitHub Pages
@@ -23,13 +23,17 @@ http://localhost:3131.
 
 ## Hosting
 
-- **GitHub Pages**, from the `main` branch, with custom domain `lescappetta.com` and **Enforce
-  HTTPS** turned on.
-- **DNS at Namecheap** for lescappetta.com:
+- The site's address is **strategicairportsolutions.com** (moved from lescappetta.com on 2026-12-01).
+  **lescappetta.com** should send visitors to it with a permanent (301) redirect, so Google
+  treats the two as one site and doesn't count duplicate content.
+- **GitHub Pages**, from the `main` branch, with custom domain `strategicairportsolutions.com` and
+  **Enforce HTTPS** turned on.
+- **DNS at Namecheap** for strategicairportsolutions.com:
   - A records on `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - AAAA records on `@`: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`,
     `2606:50c0:8003::153`
   - CNAME `www` → `<github-username>.github.io` (the account that owns the repo)
+  - Leave the Google Workspace email records (MX, and any SPF/DKIM TXT) alone.
 - If the repo moves to another GitHub account, change the `www` CNAME to that account's
   `github.io`. Then in the repo's Settings › Pages, save the custom domain again so GitHub issues
   the HTTPS certificate. If no certificate arrives within a few minutes, clear the custom domain,
@@ -54,10 +58,12 @@ If the site gets more pages, add each one to `sitemap.xml`.
 
 ## Still open
 
-- **Google Search Console:** add the domain property `lescappetta.com`, verify it with the TXT
-  record Google gives (add it in Namecheap › Advanced DNS), then submit
-  `https://lescappetta.com/sitemap.xml` and request indexing of the home page.
+- **Google Search Console:** add the domain property `strategicairportsolutions.com`, verify it with
+  the TXT record Google gives (add it in Namecheap › Advanced DNS), then submit
+  `https://strategicairportsolutions.com/sitemap.xml` and request indexing of the home page. If
+  lescappetta.com was already added, use Search Console's Change of Address tool to point it here.
 - **Headshot:** replace `img/les-cappetta.jpg` with a full-size photo from Les. Keep the
   filename, or update the `<img>` and the JSON-LD `image`.
-- **Email:** the site shows `Les.Cappetta@strategicairportsolutions.com`. That domain uses Namecheap
-  email forwarding, so check that the forward reaches Les.
+- **Email:** the site shows `Les.Cappetta@strategicairportsolutions.com`, hosted on Google
+  Workspace. Check that the address exists there, that the domain's MX records point to Google,
+  and that a test email reaches Les.

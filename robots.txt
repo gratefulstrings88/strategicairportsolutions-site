@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lescappetta.com/sitemap.xml
+Sitemap: https://strategicairportsolutions.com/sitemap.xml

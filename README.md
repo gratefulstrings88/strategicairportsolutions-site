@@ -1,4 +1,4 @@
-# lescappetta.com
+# strategicairportsolutions.com
 
 One-page site for Les Cappetta and Strategic Airport Solutions, LLC. Static HTML on GitHub Pages
 (custom domain in `CNAME`, DNS at Namecheap). No build step: push to `main` and Pages publishes it.
